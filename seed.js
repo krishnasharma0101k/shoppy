@@ -22,6 +22,9 @@ const rawUsers = [
   { name: "Arjun Mehta", email: "arjun@example.com", password: "User@1234", role: "user",  isVerified: true  },
   { name: "Priya Singh", email: "priya@example.com", password: "User@1234", role: "user",  isVerified: false },
   { name: "Rahul Verma", email: "rahul@example.com", password: "User@1234", role: "user",  isVerified: true  },
+  { name: "Sneha Iyer",  email: "sneha@example.com", password: "User@1234", role: "user",  isVerified: true  },
+  { name: "Vikram Rao",  email: "vikram@example.com", password: "User@1234", role: "user", isVerified: true  },
+  { name: "Neha Gupta",  email: "neha@example.com",  password: "User@1234", role: "user",  isVerified: true  },
 ];
 
 // ─── Products ─────────────────────────────────────────────────────────────────
@@ -86,6 +89,66 @@ const productsData = [
     rating:      4.4,
     numReviews:  53,
   },
+  {
+    name:        "Apple MacBook Air 13-inch",
+    description: "Thin and light laptop with Apple silicon, Liquid Retina display, 16GB RAM and 256GB SSD.",
+    price:       99900,
+    category:    "Electronics",
+    stock:       25,
+    imageurl:    "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400",
+    rating:      4.8,
+    numReviews:  310,
+  },
+  {
+    name:        "Apple MacBook Pro 14-inch",
+    description: "High-performance laptop with Apple silicon, Liquid Retina XDR display, 16GB RAM and 512GB SSD.",
+    price:       169900,
+    category:    "Electronics",
+    stock:       15,
+    imageurl:    "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400",
+    rating:      4.9,
+    numReviews:  180,
+  },
+  {
+    name:        "Over-Ear Wireless Headphones",
+    description: "Bluetooth headphones with deep bass, soft ear cushions and 40hr battery life.",
+    price:       2999,
+    category:    "Electronics",
+    stock:       60,
+    imageurl:    "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400",
+    rating:      4.4,
+    numReviews:  150,
+  },
+  {
+    name:        "Smart Watch",
+    description: "Fitness watch with heart rate monitor, sleep tracking and 7-day battery.",
+    price:       2499,
+    category:    "Electronics",
+    stock:       90,
+    imageurl:    "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400",
+    rating:      4.1,
+    numReviews:  205,
+  },
+  {
+    name:        "UV Protection Sunglasses",
+    description: "Classic unisex sunglasses with UV400 protection and a lightweight frame.",
+    price:       799,
+    category:    "Accessories",
+    stock:       120,
+    imageurl:    "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400",
+    rating:      4.0,
+    numReviews:  47,
+  },
+  {
+    name:        "Ceramic Coffee Mug",
+    description: "350ml microwave-safe ceramic mug for tea and coffee.",
+    price:       299,
+    category:    "Kitchen",
+    stock:       180,
+    imageurl:    "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=400",
+    rating:      4.6,
+    numReviews:  92,
+  },
 ];
 
 // ─── Seed ─────────────────────────────────────────────────────────────────────
@@ -120,10 +183,13 @@ async function seed() {
     const regularUsers = users.filter((u) => u.role === "user");
 
     const addresses = [
-      { fullname: "Riya Sharma", street: "12 MG Road",     city: "Mumbai"  },
-      { fullname: "Arjun Mehta", street: "45 Park Street", city: "Kolkata" },
-      { fullname: "Priya Singh", street: "7 Civil Lines",  city: "Delhi"   },
-      { fullname: "Rahul Verma", street: "88 Anna Salai",  city: "Chennai" },
+      { fullname: "Riya Sharma", street: "12 MG Road",      city: "Mumbai"    },
+      { fullname: "Arjun Mehta", street: "45 Park Street",  city: "Kolkata"   },
+      { fullname: "Priya Singh", street: "7 Civil Lines",   city: "Delhi"     },
+      { fullname: "Rahul Verma", street: "88 Anna Salai",   city: "Chennai"   },
+      { fullname: "Sneha Iyer",  street: "23 Brigade Road", city: "Bengaluru" },
+      { fullname: "Vikram Rao",  street: "5 Banjara Hills", city: "Hyderabad" },
+      { fullname: "Neha Gupta",  street: "18 Hazratganj",   city: "Lucknow"   },
     ];
 
     const statuses = ["pending", "shipped", "delivered"];
